@@ -4,7 +4,7 @@
 ***
 
 
-  *  [Twitter](https://twitter.com/cvalverdecr
+  *  [Twitter](https://twitter.com/cvalverdecr)
   *  [Instragram](https://www.instagram.com/cvalverdecr/)
   *  [Facebook](https://www.facebook.com/carlos.valverdecarvajal)
    
